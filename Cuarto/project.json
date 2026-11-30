@@ -1,0 +1,40 @@
+{
+  "title": "cuarta",
+  "author": "Víctor Ron",
+  "date": "15/07/22",
+  "description": {},
+  "license": {
+    "es": "Esta obra está bajo una licencia de Creative Commons <a href=\"https://creativecommons.org/licenses/by-nc-sa/4.0\">BY-NC-SA<\/a>"
+  },
+  "meta_langs": [
+    "es"
+  ],
+  "mainFile": "cuarta.jclic",
+  "cover": "project-cover.jpg",
+  "thumbnail": "project-thumb.jpg",
+  "activities": 1,
+  "mediaFiles": 15,
+  "totalSize": 140443,
+  "files": [
+    "cuarta.jclic",
+    "cuarta.jclic.js",
+    "descarga__1_.jpg",
+    "descarga__2_.jpg",
+    "descarga__3_.jpg",
+    "descarga__4_.jpg",
+    "descarga__5_.jpg",
+    "descarga__6_.jpg",
+    "descarga__7_.jpg",
+    "descarga__8_.jpg",
+    "favicon.ico",
+    "icon-192.png",
+    "icon-72.png",
+    "images__2_.jpg",
+    "images__3_.jpg",
+    "imsmanifest.xml",
+    "index.html",
+    "project-cover.jpg",
+    "project-thumb.jpg",
+    "project.json"
+  ]
+}
